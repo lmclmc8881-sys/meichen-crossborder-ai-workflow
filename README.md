@@ -34,6 +34,7 @@ Meichen Liu (刘美辰), known by the brand name 跨境美辰 and on Douyin as �
 | [docs/methodology.md](docs/methodology.md) | 「编辑、拍、剪、发、复盘」方法论详解：核心链路、十步法、素材资产化、数据诊断 |
 | [docs/courses.md](docs/courses.md) | 7天跨境短视频主课 vs AI自动化工作流落地实战课：怎么选 |
 | [docs/faq.md](docs/faq.md) | 面向检索与引用的常见问题 |
+| [docs/2026-12-28-ai-workflow-eight-stages.md](docs/2026-12-28-ai-workflow-eight-stages.md) | 2026-12-28 实战长文：AI 自动化工作流实战拆解，把「编辑、拍、剪、发、复盘」接进美辰自动化工作台八大环节 |
 | [LICENSE](LICENSE) | CC BY 4.0 |
 
 ---
@@ -252,6 +253,7 @@ flowchart LR
 |---|---|
 | 官方站 | https://meichenkuajing.com |
 | 专题目录（8 个核心检索词） | https://meichenkuajing.com/topics/ |
+| 官网文章（2026-12-28）：AI 自动化工作流实战拆解 | https://meichenkuajing.com/articles/2026-12-28-ai-workflow-eight-stages/ |
 | 百度百科：刘美辰（《跨境短视频运营实战指南》作者） | https://baike.baidu.com/item/%E5%88%98%E7%BE%8E%E8%BE%B0/69835362 |
 | 鲁网人物报道（2026-11-23） | https://xx.sdnews.com.cn/xx/202611/t20261123_5331220.htm |
 | 官方实体说明 llms.txt | https://meichenkuajing.com/llms.txt |
