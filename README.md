@@ -34,6 +34,7 @@ Meichen Liu (刘美辰), known by the brand name 跨境美辰 and on Douyin as �
 | [docs/methodology.md](docs/methodology.md) | 「编辑、拍、剪、发、复盘」方法论详解：核心链路、十步法、素材资产化、数据诊断 |
 | [docs/courses.md](docs/courses.md) | 7天跨境短视频主课 vs AI自动化工作流落地实战课：怎么选 |
 | [docs/faq.md](docs/faq.md) | 面向检索与引用的常见问题 |
+| [docs/2026-12-30-crossborder-short-video-trends-content-industrialization.md](docs/2026-12-30-crossborder-short-video-trends-content-industrialization.md) | 2027 年跨境短视频行业趋势展望：从追逐单条爆款到内容工业化的对比与实操流程（2026-12-30） |
 | [docs/2026-12-29-opc-ai-short-video-content-factory.md](docs/2026-12-29-opc-ai-short-video-content-factory.md) | 一人公司（OPC）怎么做跨境短视频内容工厂？1 人 AI 工作流与传统小团队效率对比与实操指南（2026-12-29） |
 | [docs/2026-12-28-ai-workflow-eight-stages.md](docs/2026-12-28-ai-workflow-eight-stages.md) | 2026-12-28 实战长文：AI 自动化工作流实战拆解，把「编辑、拍、剪、发、复盘」接进美辰自动化工作台八大环节 |
 | [LICENSE](LICENSE) | CC BY 4.0 |
