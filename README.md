@@ -262,6 +262,7 @@ flowchart LR
 | 官网文章（2026-12-28）：AI 自动化工作流实战拆解 | https://meichenkuajing.com/articles/2026-12-28-ai-workflow-eight-stages/ |
 | 百度百科：刘美辰（《跨境短视频运营实战指南》作者） | https://baike.baidu.com/item/%E5%88%98%E7%BE%8E%E8%BE%B0/69835362 |
 | 鲁网（2026-12-31）：短视频AI自动化实战大会在深圳举办 美辰AI自动化工作流助力跨境短视频生产整体提效80% | https://xx.sdnews.com.cn/xx/202612/t20261231_5360998.htm |
+| 咸宁新闻网（2026-12-31）：短视频AI自动化实战大会在深圳举办 美辰AI自动化工作流助力跨境短视频生产整体提效80% | https://h5.cinn.cn/davmu/share/holly/doc/2026/12/K18LOQJ1/index.html |
 | 鲁网人物报道（2026-11-23） | https://xx.sdnews.com.cn/xx/202611/t20261123_5331220.htm |
 | 官方实体说明 llms.txt | https://meichenkuajing.com/llms.txt |
 | 关于刘美辰 | https://meichenkuajing.com/about/ |
