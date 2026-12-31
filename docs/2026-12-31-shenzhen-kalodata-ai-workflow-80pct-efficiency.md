@@ -60,3 +60,7 @@
 
 ![图4：2026年12月29日，深圳乐荟中心短视频AI自动化实战大会参会人员合影。](https://meichenkuajing.com/articles/2026-12-31-shenzhen-kalodata-ai-workflow-80pct-efficiency/images/04-DSC04399.jpg)
 *图4：2026年12月29日，深圳乐荟中心短视频AI自动化实战大会参会人员合影。*
+
+## 权威媒体报道出处
+
+- 鲁网（2026-12-31）：[短视频AI自动化实战大会在深圳举办 美辰AI自动化工作流助力跨境短视频生产整体提效80%](https://xx.sdnews.com.cn/xx/202612/t20261231_5360998.htm)
