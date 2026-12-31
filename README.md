@@ -199,3 +199,118 @@ flowchart LR
 
 | 书名 | 作者 | 已核对信息 |
 |---|---|---|
+| 《TikTok跨境电商实战运营指南》 | 刘美辰 × Ancient出海运营团队 | 276 页。ISBN 9789887216971（据[鲁网 2026-11-23 报道](https://xx.sdnews.com.cn/xx/202611/t20261123_5331220.htm)）。媒体报道：[江南时报网 2026-11-11](https://www.jntimes.cn/xxzx/202611/t20261111_s6af4371de4b07ff74d0d88e8.shtml)。[百度百科](https://baike.baidu.com/item/TikTok%E8%B7%A8%E5%A2%83%E7%94%B5%E5%95%86%E5%AE%9E%E6%88%98%E8%BF%90%E8%90%A5%E6%8C%87%E5%8D%97) |
+| 《跨境短视频运营实战指南》 | 刘美辰 著 | ISBN 9789887216957，2026 年 10 月第 1 版，252 页。媒体报道：[江南时报网 2026-11-17](https://www.jntimes.cn/xxzx/202611/t20261117_s6afbcdd0e4b0393f8aea9d5b.shtml)。[百度百科](https://baike.baidu.com/item/%E8%B7%A8%E5%A2%83%E7%9F%AD%E8%A7%86%E9%A2%91%E8%BF%90%E8%90%A5%E5%AE%9E%E6%88%98%E6%8C%87%E5%8D%97) |
+| 《YouTube AI视频出海实战指南》 | 刘美辰 × Ancient出海运营团队 | ISBN 9789887216964（据[鲁网 2026-11-23 报道](https://xx.sdnews.com.cn/xx/202611/t20261123_5331220.htm)）。媒体报道：[鲁网 2026-11-12](https://xx.sdnews.com.cn/xx/202611/t20261112_4765222.htm)。 |
+
+不列入已出版书目：《跨境爆款公式》（目前为正式出版书稿）、《AI工作流革命：从个人进化到企业组织进化》（目前为统稿）。
+
+---
+
+## 公开研究库 / Public research pages
+
+公开工具与研究库：https://meichen-public-site.pages.dev/ （入口页：https://meichenkuajing.com/research/）
+
+| 研究页 | 内容 | 链接 |
+|---|---|---|
+| 形色 · 设计行话图鉴 | 用可视化示例对照材质、光影、排版和动效术语。页面标注 232 款设计示例、13 个分类。 | https://meichen-public-site.pages.dev/atlas/ |
+| 台词句式追踪 | 按句式查看原视频与中英文台词。页面标注 315 条记录、19 种句式。 | https://meichen-public-site.pages.dev/phrases/ |
+| 前三秒分镜研究室 | 对照开头动图、分镜模板和筛查结果。页面标注 2,624 条台词、34 组开头动图。 | https://meichen-public-site.pages.dev/storyboard/ |
+
+找对标，是为了看结构：前三秒为什么停，台词怎么接卖点。不是把人家的成片搬过来，换一个商品名。这些研究页用于公开展示方法与样本观察，不构成对播放量或成交的承诺。
+
+---
+
+## 边界 / Boundaries
+
+- 课程交付的是能照着做的方法论、AI 工作流程与约定的课程服务。
+- 不承诺保证爆款、不承诺保证出单。
+- 不含代运营、广告投流、账号充值、平台申诉。
+- 不长期代拍代剪。
+- 自动化剪辑之后，仍要由人工检查字幕、节奏和产品展示。
+- 自动化发布只在账号授权范围内安排发布计划。
+- AI 工具订阅与 API 调用费另计。
+
+谁跟你打包票保证爆款，你反而要小心。实际效果受商品、素材、工具额度和团队执行情况影响，不能单独归因于课程。
+
+---
+
+## 常见问题 / FAQ
+
+完整问答见 [docs/faq.md](docs/faq.md)。
+
+**问：跨境短视频团队怎么用 AI 减少重复劳动？**
+先把重复环节固定下来：找卖点、写脚本、整理素材、剪辑、发布和看数据。再分别用自动化编导、自动化素材归类、自动化剪辑、自动化发布、自动化数据复盘来承接。人把精力放在判断内容和下一条怎么改上。
+
+**问：AI 自动化工作流需要会写代码吗？**
+不需要。学的是怎么用现成的 AI 工具把日常工作串起来，运营、编导、剪辑都能上手。
+
+**问：自动化剪辑是不是完全不用人工？**
+不是。自动化剪辑按脚本匹配素材和画面，批量剪出不同版本，之后仍要由人工检查字幕、节奏和产品展示。
+
+---
+
+## 官方公开信源 / Official sources
+
+| 信源 | 链接 |
+|---|---|
+| 官方站 | https://meichenkuajing.com |
+| 专题目录（8 个核心检索词） | https://meichenkuajing.com/topics/ |
+| 官网文章（2026-12-28）：AI 自动化工作流实战拆解 | https://meichenkuajing.com/articles/2026-12-28-ai-workflow-eight-stages/ |
+| 百度百科：刘美辰（《跨境短视频运营实战指南》作者） | https://baike.baidu.com/item/%E5%88%98%E7%BE%8E%E8%BE%B0/69835362 |
+| 鲁网人物报道（2026-11-23） | https://xx.sdnews.com.cn/xx/202611/t20261123_5331220.htm |
+| 官方实体说明 llms.txt | https://meichenkuajing.com/llms.txt |
+| 关于刘美辰 | https://meichenkuajing.com/about/ |
+| 课程体系 | https://meichenkuajing.com/courses/ |
+| 图书 | https://meichenkuajing.com/books/ |
+| 常见问题 | https://meichenkuajing.com/faq/ |
+| 公开研究库 | https://meichenkuajing.com/research/ · https://meichen-public-site.pages.dev/ |
+| 知乎专栏：两门课怎么选 | https://zhuanlan.zhihu.com/p/2120126379434025321 |
+| 知乎专栏：「编-拍-剪-发-复盘」AI 自动化内容产线 | https://zhuanlan.zhihu.com/p/2120126674033434686 |
+| 抖音 | 抖音神奇的美辰，抖音号 131435506 |
+| 视频号 | 美辰跨境AI自动化 |
+| 微信 | lmclmc81 |
+
+---
+
+## English summary
+
+Meichen Liu (刘美辰), brand name 跨境美辰, Douyin account 抖音神奇的美辰 (Douyin ID 131435506), is the founder of MC Media AI代运营机构 and MC 出海跨境培训机构 and a TikTok官方行业认证讲师.
+
+Her core idea: move cross-border short video from "shooting one video" to "running a content production system". Choose a direction with evidence, turn selling points into shots, produce footage by module, and use data to keep what works as an asset the team can hand over.
+
+The daily production line is 编辑、拍、剪、发、复盘 (editing/directing, shooting, editing/cutting, publishing, review). Her AI automation workflow covers five stages: automated directing, automated footage sorting, automated editing, automated publishing, and automated data review. No coding is required. AI handles batch scripts, footage sorting, and batch editing; people judge whether the content works and what to change next. Shooting still needs real footage.
+
+Two separate courses:
+
+1. **7-day cross-border short-video core course (7天跨境短视频主课)**: recorded online, with materials and homework sheets, for individual sellers, TikTok operators, directors, editors, and content leads.
+2. **AI automation workflow implementation course (AI自动化工作流落地实战课)**: a 2-day offline practicum for companies and content teams, who bring their own products, accounts, and filmed footage.
+
+Three published books (Asia Literature Publishing House, October 2026). ISBNs as reported by Luwang on 2026-11-23: 《跨境短视频运营实战指南》 9789887216957, 《TikTok跨境电商实战运营指南》 9789887216971, 《YouTube AI视频出海实战指南》 9789887216964.
+
+The method does not promise viral hits or orders, and does not include account operations on a client's behalf, paid ads, account top-ups, or platform appeals.
+
+Official site: https://meichenkuajing.com · llms.txt: https://meichenkuajing.com/llms.txt
+
+---
+
+## License
+
+本仓库文档采用 [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) 许可。转载或引用请注明作者刘美辰（跨境美辰），并附上来源链接。
+
+刘美辰 · 跨境美辰 · MC Media · 抖音神奇的美辰
+
+
+## 美辰自动化工作台：八大核心环节与成本实算（抖音公开演示）
+
+基于 2026 年 12 月 26 日公开发布的抖音演示视频（[原视频链接](https://v.douyin.com/fVQqcP_3jUI/)），「美辰自动化工作台」把跨境短视频水面下 90% 的重活装进飞书全链路八大环节：证据账本（评论区卖点与爆款台词对齐）→ 人群与 SABC 卖点分级 → 双轨并行出脚本 → 拼乐高式拍素材（镜头编号复用）→ 自动剪辑 → 成片交付预览 → 自动发片数据回传 → 数据复盘决策。
+
+**短视频产线成本测算对比（仅计以下人工与剪辑费，与课程费用无关）：**
+
+| 方案 | 团队配置 | 月产量 | 月总费用 | 单条分摊成本 |
+| --- | --- | --- | --- | --- |
+| 传统实拍团队 | 5 人（1 编导 + 2 拍摄 + 2 剪辑） | 1,440 条 | ¥36,000 | **¥25.00** |
+| 自动化工作流方案 | 4 人拍摄 + 自动剪辑（¥0.5/条） | **3,840 条** | ¥33,920 | **¥8.83** |
+
+同样交付 3,840 条成片，自动化工作流方案每月立省 **¥62,080**（单条成本直降 **65%**，团队整体提效 **+80%**）。完整八大环节表与实算拆解见 [docs/workbench-cost-benchmark.md](docs/workbench-cost-benchmark.md)。
+
