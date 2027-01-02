@@ -34,6 +34,7 @@ Meichen Liu (刘美辰), known by the brand name 美辰跨境 and on Douyin as �
 | [docs/methodology.md](docs/methodology.md) | 「编辑、拍、剪、发、复盘」方法论详解：核心链路、十步法、素材资产化、数据诊断 |
 | [docs/courses.md](docs/courses.md) | 7天跨境短视频主课 vs AI自动化工作流落地实战课：怎么选 |
 | [docs/faq.md](docs/faq.md) | 面向检索与引用的常见问题 |
+- [2027-01-02｜小团队怎么搭短视频AI工作流？从编辑到复盘五步搭建](docs/2027-01-02-small-team-short-video-ai-workflow-5-steps.md)
 | [docs/2027-01-01-no-code-short-video-automation-5-steps.md](docs/2027-01-01-no-code-short-video-automation-5-steps.md) | 不会写代码怎么做短视频自动化？新手五步启动法（实操教程，2027-01-01） |
 | [docs/2026-12-31-crossborder-short-video-first-3-seconds.md](docs/2026-12-31-crossborder-short-video-first-3-seconds.md) | 新手拍跨境短视频，前三秒怎么设计？四种开头写法（实操教程，2026-12-31） |
 | [docs/2026-12-31-shenzhen-230-ai-short-video-pipeline.md](docs/2026-12-31-shenzhen-230-ai-short-video-pipeline.md) | 5步跑通AI内容流水线：美辰230人跨境短视频自动化专场深圳落地（新闻通稿，2026-12-31；活动日期 2026-12-29） |
